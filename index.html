@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Date and Time</title>
+<style>
+body{
+    font-family: Arial;
+    text-align:center;
+    background: linear-gradient(135deg,#6a11cb,#2575fc);
+    color:white;
+    padding-top:120px;
+}
+
+button{
+    padding:12px 25px;
+    font-size:18px;
+    border:none;
+    border-radius:25px;
+    background:white;
+    color:#2575fc;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#eee;
+    transform:scale(1.05);
+}
+
+#result{
+    margin-top:30px;
+    font-size:22px;
+    font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Current Date & Time</h1>
+
+<button onclick="showDate()">Display Date and Time</button>
+
+<p id="result"></p>
+
+<script>
+function showDate(){
+let now = new Date();
+document.getElementById("result").innerHTML = now;
+}
+</script>
+
+</body>
+</html>
